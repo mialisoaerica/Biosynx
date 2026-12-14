@@ -1,8 +1,9 @@
 import React from 'react';
+import { PhotoPair } from '../components/ProjectImages.jsx';
 import { Icon } from '../components/Icon.jsx';
 import { SectionHeading } from '../components/SectionHeading.jsx';
 
-export function ChallengeSection({ content }) {
+export function ChallengeSection({ content, language }) {
   return (
     <section className="section challenge-section" id="enjeu">
       <div className="page-width challenge-layout">
@@ -15,6 +16,7 @@ export function ChallengeSection({ content }) {
           </aside>
         </div>
       </div>
+      <div className="page-width"><PhotoPair language={language} items={['zebu', 'material']} /></div>
     </section>
   );
 }

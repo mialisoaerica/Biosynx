@@ -1,8 +1,9 @@
 import React from 'react';
+import { PhotoPair } from '../components/ProjectImages.jsx';
 import { Icon } from '../components/Icon.jsx';
 import { SectionHeading } from '../components/SectionHeading.jsx';
 
-export function ProcessSection({ content }) {
+export function ProcessSection({ content, language }) {
   return (
     <section className="section process-section" id="procede">
       <div className="page-width">
@@ -18,6 +19,7 @@ export function ProcessSection({ content }) {
             </li>
           ))}
         </ol>
+        <PhotoPair language={language} items={['cycle', 'briquettes']} />
       </div>
     </section>
   );

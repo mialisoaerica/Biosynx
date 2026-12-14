@@ -1,8 +1,9 @@
 import React from 'react';
+import { CommitmentBanner } from '../components/ProjectImages.jsx';
 import { Icon } from '../components/Icon.jsx';
 import { SectionHeading } from '../components/SectionHeading.jsx';
 
-export function AmbitionSection({ content }) {
+export function AmbitionSection({ content, language }) {
   return (
     <section className="section ambition-section">
       <div className="page-width ambition-panel">
@@ -17,6 +18,7 @@ export function AmbitionSection({ content }) {
           ))}
         </ul>
       </div>
+      <CommitmentBanner language={language} />
     </section>
   );
 }

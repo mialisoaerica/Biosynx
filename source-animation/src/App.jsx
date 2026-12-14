@@ -9,6 +9,7 @@ import { ChallengeSection } from './sections/ChallengeSection.jsx';
 import { ProcessSection } from './sections/ProcessSection.jsx';
 import { MachineSection } from './sections/MachineSection.jsx';
 import { AmbitionSection } from './sections/AmbitionSection.jsx';
+import { LandscapeBanner } from './components/ProjectImages.jsx';
 import { ContactSection } from './sections/ContactSection.jsx';
 
 export default function App() {
@@ -23,10 +24,11 @@ export default function App() {
       <Header content={content} language={language} onToggleLanguage={toggleLanguage} activeSection={activeSection} />
       <main id="main-content">
         <HeroSection content={content.hero} principles={content.principles} />
-        <ChallengeSection content={content.challenge} />
-        <ProcessSection content={content.process} />
+        <LandscapeBanner language={language} />
+        <ChallengeSection content={content.challenge} language={language} />
+        <ProcessSection content={content.process} language={language} />
         <MachineSection content={content.machine} />
-        <AmbitionSection content={content.ambition} />
+        <AmbitionSection content={content.ambition} language={language} />
         <ContactSection content={content.contact} navigation={content.navigation} />
       </main>
       <BackToTopButton visible={showBackToTop} label={content.contact.backToTop} />

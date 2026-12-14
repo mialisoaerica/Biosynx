@@ -249,3 +249,19 @@ h1 em { color: var(--brand); font-style: normal; }
   .navigation > a::after { transition: none; }
   .back-to-top { transition: none; }
 }
+
+
+/* Visuels de contexte et du procédé */
+.site-banner { overflow: hidden; margin-top: 42px; margin-bottom: 0; border-radius: 10px; }
+.site-banner img { display: block; width: 100%; height: auto; }
+.commitment-banner { margin-top: 32px; }
+.photo-pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; margin-top: 48px; }
+.photo-card { overflow: hidden; margin: 0; border: 1px solid var(--line); border-radius: 10px; background: var(--surface); }
+.photo-card img { display: block; width: 100%; aspect-ratio: 16 / 10; object-fit: cover; }
+.photo-card figcaption { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; padding: 15px 18px; color: var(--ink); font-size: 14px; }
+.photo-card figcaption span { color: var(--muted); font-size: 12px; text-align: right; }
+@media (max-width: 600px) {
+  .site-banner { margin-top: 28px; }
+  .photo-pair { grid-template-columns: 1fr; gap: 16px; margin-top: 32px; }
+  .photo-card figcaption { flex-wrap: wrap; }
+}
