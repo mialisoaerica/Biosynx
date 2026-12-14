@@ -1,7 +1,7 @@
-BIOSYNX — SITE AVEC IMAGES
+BIOSYNX — SITE AVEC STYLE DU VISUEL
 
 Ouvrez index.html pour consulter le site. Pour publier le site, transférez le contenu de ce dossier, y compris assets et biosynx-logo.jpg, sur votre hébergement.
 
-Les images ont été placées selon le contenu : Madagascar après l’accueil ; zébu et matière première dans l’enjeu ; cycle et briquettes dans le procédé ; engagement après l’ambition. Les images sont des illustrations.
+Les sections, la navigation et le logo d’origine sont conservés. Les couleurs, encadrés et illustrations s’inspirent du visuel de référence. Les vues de forêt et de machine sont des illustrations extraites du visuel fourni, et non des preuves de performance.
 
 Le dossier source-animation contient le code React et les images nécessaires aux modifications futures. Pour reconstruire avec Vite : dans ce dossier, lancez npm install puis npm run build.

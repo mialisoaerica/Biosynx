@@ -27,7 +27,7 @@ export default function App() {
         <LandscapeBanner language={language} />
         <ChallengeSection content={content.challenge} language={language} />
         <ProcessSection content={content.process} language={language} />
-        <MachineSection content={content.machine} />
+        <MachineSection content={content.machine} language={language} />
         <AmbitionSection content={content.ambition} language={language} />
         <ContactSection content={content.contact} navigation={content.navigation} />
       </main>
