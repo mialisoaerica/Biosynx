@@ -47,7 +47,6 @@ h1 em { color: var(--brand); font-style: normal; }
 .hero-location { display: flex; align-items: center; gap: 10px; margin: 31px 0 0; color: var(--muted); font-size: 12px; }
 .location-mark { color: var(--clay); font-size: 17px; }
 .hero-visual { position: relative; padding: 20px; border: 1px solid var(--line-strong); border-radius: 18px; background: var(--surface); box-shadow: var(--shadow-soft); }
-.hero-visual::after { position: absolute; top: -12px; right: 22px; z-index: -1; width: 38%; height: 34%; border: 1px solid var(--line-strong); border-radius: 16px; content: ''; }
 .hero-visual-header { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin: 1px 0 14px; color: var(--muted); font-size: 10px; font-weight: 700; letter-spacing: .11em; text-transform: uppercase; }
 .visual-status { display: inline-flex; align-items: center; gap: 8px; }
 .visual-status i { width: 7px; height: 7px; border-radius: 50%; background: #74a866; box-shadow: 0 0 0 4px rgba(116, 168, 102, .13); }
